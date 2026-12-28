@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaled Hamed, data analyst in the UAE</title>
+<meta name="description" content="Data analysis projects by Khaled Hamed: SQL, Tableau, Python and Excel, each with its finding, dashboard and code.">
+<meta property="og:title" content="Khaled Hamed, data analyst in the UAE">
+<meta property="og:description" content="Data analysis projects, each with its finding, dashboard and code.">
+<meta property="og:image" content="https://khaled-mohammed-hamed.github.io/images/preview.png">
+<meta property="og:url" content="https://khaled-mohammed-hamed.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c1424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2311203a'/%3E%3Crect x='7' y='17' width='4' height='8' rx='1' fill='%237fb2e5'/%3E%3Crect x='14' y='12' width='4' height='13' rx='1' fill='%237fb2e5'/%3E%3Crect x='21' y='7' width='4' height='18' rx='1' fill='%23e3b873'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+<style>
+:root { color-scheme: dark; --text: #f3f6fb; --soft: #a8b6cc; --blue: #7fb2e5; --gold: #e3b873; --line: rgba(143, 179, 220, .18); --card: linear-gradient(160deg, #1d3454, #152843); }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; background: #0c1424; }
+body { font: 400 1.0625rem/1.65 Manrope, "Segoe UI", system-ui, sans-serif; color: var(--text); background: linear-gradient(165deg, #0c1424, #11203a 45%, #16304f) no-repeat; }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+a { color: var(--blue); text-underline-offset: .22em; }
+a:hover { color: var(--text); }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 6px; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 7vw, 4.75rem); font-weight: 800; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 800; margin-bottom: 2rem; }
+h3 { font-size: clamp(1.375rem, 2.6vw, 1.75rem); font-weight: 800; }
+section { padding-block: 3.5rem; }
+
+header { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3.5rem; align-items: center; padding-block: 5rem 4rem; }
+.role { font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: var(--gold); font-weight: 600; margin: .75rem 0 1.5rem; }
+.intro { color: var(--soft); font-size: 1.125rem; max-width: 34rem; }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+header .links { margin-top: 2rem; }
+.links a { font-weight: 600; padding-block: .3rem; }
+
+.cards { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.1rem 1.2rem; color: var(--soft); text-decoration: none; font-size: .875rem; line-height: 1.4; box-shadow: 0 10px 24px rgba(5, 10, 20, .4); display: flex; flex-direction: column; gap: .8rem; }
+.card:hover { border-color: var(--gold); color: var(--soft); }
+.card b { color: var(--text); font-weight: 800; }
+.card i { display: block; background: #5b86b8; }
+.card .hot i, .card i.hot { background: var(--gold); }
+.columns { display: flex; align-items: flex-end; gap: 5px; height: 112px; margin-top: auto; }
+.columns i { flex: 1; border-radius: 4px 4px 0 0; }
+.donut { width: 112px; margin: auto; display: block; }
+.wide { grid-column: 1 / -1; }
+.row { display: grid; grid-template-columns: 5.2rem 1fr 2rem; gap: .6rem; align-items: center; }
+.row i { height: 12px; border-radius: 0 4px 4px 0; }
+.row b { text-align: right; }
+
+article { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2.5rem; align-items: center; padding-block: 2.25rem; scroll-margin-top: 1rem; }
+h2 + article { padding-top: 0; }
+article + article { border-top: 1px solid var(--line); }
+article p { color: var(--soft); margin-top: 1rem; }
+.shot { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 14px 34px rgba(5, 10, 20, .45); }
+.shot img { display: block; width: 100%; height: auto; }
+article .tools { color: var(--text); font-weight: 600; font-size: .95rem; }
+.tools span { color: var(--gold); }
+
+.about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3.5rem; }
+dt { font-weight: 600; }
+dd { color: var(--soft); margin-bottom: 1.35rem; }
+.when { color: var(--gold); font-size: .95rem; }
+footer { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; }
+footer h2 { margin-bottom: 1rem; }
+
+@media (max-width: 860px) {
+  header, article, .about { grid-template-columns: 1fr; gap: 2rem; }
+  header { padding-block: 3rem 1.5rem; gap: 2.5rem; }
+  section { padding-block: 2.5rem; }
+}
+@media (max-width: 420px) { .cards { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div>
+    <h1>Khaled Hamed</h1>
+    <p class="role">Data analyst in the United Arab Emirates</p>
+    <p class="intro">I answer business questions from raw data with SQL, Tableau, Python and Excel. Before that I worked for more than four years in IT support and software testing, so I check the data before I trust a number.</p>
+    <p class="links"><a href="#projects">Projects</a> <a href="https://www.linkedin.com/in/khaled--hamed/">LinkedIn</a> <a href="https://github.com/Khaled-Mohammed-Hamed">GitHub</a> <a href="https://public.tableau.com/app/profile/khaled.hamed3036">Tableau Public</a></p>
+  </div>
+  <div class="cards">
+    <a class="card" href="#olist"><span>Olist orders by month in 2017. November is the peak with <b>7,544</b></span><span class="columns" aria-hidden="true"><i style="height:10.6%"></i><i style="height:23.6%"></i><i style="height:35.6%"></i><i style="height:31.9%"></i><i style="height:49.0%"></i><i style="height:43.0%"></i><i style="height:53.4%"></i><i style="height:57.4%"></i><i style="height:56.8%"></i><i style="height:61.4%"></i><i style="height:100.0%" class=hot></i><i style="height:75.2%"></i></span></a>
+    <a class="card" href="#uae"><span>UAE analyst ads covered: <b>19%</b> with four tools, <b>28%</b> with Power BI</span>
+      <svg class="donut" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke-width="6"><circle cx="21" cy="21" r="15.915" stroke="#2a4468"/><circle cx="21" cy="21" r="15.915" stroke="#6fa3db" stroke-dasharray="18.6 81.4" stroke-dashoffset="25"/><circle cx="21" cy="21" r="15.915" stroke="#e3b873" stroke-dasharray="7.8 92.2" stroke-dashoffset="5.7"/></svg></a>
+    <a class="card wide" href="#incidents"><span>Median days to solve an IT incident, by priority</span><span><span class="row hot"><span>Critical</span><i style="width:100%"></i><b>3.3</b></span><span class="row"><span>High</span><i style="width:48%"></i><b>1.6</b></span><span class="row"><span>Moderate</span><i style="width:27%"></i><b>0.9</b></span><span class="row"><span>Low</span><i style="width:6%"></i><b>0.2</b></span></span></a>
+  </div>
+</header>
+<main>
+  <section id="projects" class="wrap">
+    <h2>Projects</h2>
+    <article id="uae">
+      <a class="shot" href="https://khaled-mohammed-hamed.github.io/uae-data-analyst-tools/"><img src="images/uae.png" width="1320" height="850" alt="The page where you tick the tools you know and see how many job ads they cover" loading="lazy"></a>
+      <div>
+        <h3>What should a data analyst in the UAE learn next?</h3>
+        <p>787,686 job ads from 2023, cleaned in SQL Server and checked with pandas. SQL, Excel, Python and Tableau cover 19% of the Data Analyst ads in the UAE completely. With Power BI it is 28%, and with R after it 35%.</p>
+        <p class="tools">SQL Server <span>/</span> pandas <span>/</span> Power BI</p>
+        <p class="links"><a href="https://khaled-mohammed-hamed.github.io/uae-data-analyst-tools/">Try it with your own tools</a> <a href="https://github.com/Khaled-Mohammed-Hamed/uae-data-analyst-tools">Code and report</a></p>
+      </div>
+    </article>
+    <article id="retail">
+      <a class="shot" href="https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations"><img src="images/retail.png" width="2104" height="1114" alt="Excel dashboard with sold and cancelled value, months, time to cancellation, products and customers" loading="lazy"></a>
+      <div>
+        <h3>How much of what a shop sells is cancelled again?</h3>
+        <p>1,067,371 invoice lines of a UK online gift shop, too many for one Excel sheet, so they go through Power Query into the Data Model. 3.65% of the sales value was cancelled again. Two orders alone are a third of that, and both were taken back within 16 minutes.</p>
+        <p class="tools">Excel <span>/</span> Power Query <span>/</span> DAX</p>
+        <p class="links"><a href="https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations">Workbook and code</a></p>
+      </div>
+    </article>
+    <article id="incidents">
+      <a class="shot" href="https://public.tableau.com/app/profile/khaled.hamed3036/viz/ITIncidentDashboardandStory/Incidentdashboard"><img src="images/incidents.png" width="1200" height="700" alt="Tableau dashboard with the median days to solve for each priority" loading="lazy"></a>
+      <div>
+        <h3>Which support tickets take longest to solve?</h3>
+        <p>24,918 IT incidents from a public dataset. The Critical ones are the slowest: half of them took more than 3.3 days, against 0.9 for Moderate. I would name one person to follow each Critical incident, and measure again after three months.</p>
+        <p class="tools">Python <span>/</span> pandas <span>/</span> Tableau</p>
+        <p class="links"><a href="https://public.tableau.com/app/profile/khaled.hamed3036/viz/ITIncidentDashboardandStory/Incidentdashboard">Dashboard</a> <a href="https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis">Notebooks and memo</a></p>
+      </div>
+    </article>
+    <article id="olist">
+      <a class="shot" href="https://public.tableau.com/app/profile/khaled.hamed3036/viz/OlistSalesandDeliveryDashboard_17982064741140/OlistDashboard"><img src="images/olist.png" width="2420" height="1592" alt="Tableau dashboard with revenue, orders, late delivery rate and delivery days" loading="lazy"></a>
+      <div>
+        <h3>What do customers say when an order arrives late?</h3>
+        <p>Five business questions on 99,441 orders from a Brazilian marketplace. Late orders average 2.26 stars and on-time orders 4.28. Rio de Janeiro brings 13% of the revenue, and 12% of its delivered orders arrive late, 2.7 times the São Paulo rate.</p>
+        <p class="tools">PostgreSQL <span>/</span> Tableau</p>
+        <p class="links"><a href="https://public.tableau.com/app/profile/khaled.hamed3036/viz/OlistSalesandDeliveryDashboard_17982064741140/OlistDashboard">Dashboard</a> <a href="https://github.com/Khaled-Mohammed-Hamed/olist-ecommerce-sql">SQL and results</a></p>
+      </div>
+    </article>
+  </section>
+  <section class="wrap about">
+    <div>
+      <h2>Experience</h2>
+      <dl>
+        <dt>Document Controller, Bainona Engineering Consultancy</dt>
+        <dd><span class="when">October 2025 to now, UAE</span><br>I keep the document logs of building projects in Excel and track what is still under review.</dd>
+        <dt>Software Tester, TebaLink</dt>
+        <dd><span class="when">November 2022 to April 2024, Egypt</span><br>I tested web and mobile apps, reported bugs in Jira and wrote test reports for the project team.</dd>
+        <dt>IT support in a school, a supermarket and a delivery company</dt>
+        <dd><span class="when">September 2019 to November 2022, Giza</span><br>I supported more than 100 users at the school and looked after the POS systems of the supermarket.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Tools</h2>
+      <dl>
+        <dt>SQL</dt><dd>PostgreSQL and SQL Server: joins, CTEs, window functions</dd>
+        <dt>Tableau</dt><dd>Dashboards, calculated fields, LOD expressions</dd>
+        <dt>Python</dt><dd>pandas: cleaning, merging, grouping and charts</dd>
+        <dt>Excel</dt><dd>Data cleaning, PivotTables, SUMIFS and COUNTIFS</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <dl>
+        <dt>Bachelor's degree in Computer Science (Information Systems)</dt><dd><span class="when">Mansoura University, 2015 to 2019</span></dd>
+        <dt>Diploma in Artificial Intelligence (Python, data analysis)</dt><dd><span class="when">Instant Center, 2023 to 2024</span></dd>
+        <dt>Diploma in Information Technology (CCNA, MCSA and Linux courses)</dt><dd><span class="when">IT Gateway, 2021</span></dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <dl><dt>Arabic</dt><dd>Native</dd><dt>English</dt><dd>Professional working proficiency</dd></dl>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <h2>Contact</h2>
+  <p class="links"><a href="https://www.linkedin.com/in/khaled--hamed/">Message me on LinkedIn</a> <a href="https://github.com/Khaled-Mohammed-Hamed">GitHub</a> <a href="https://public.tableau.com/app/profile/khaled.hamed3036">Tableau Public</a></p>
+</footer>
+</body>
+</html>
